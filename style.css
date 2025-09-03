@@ -1,0 +1,92 @@
+/* საერთო სტილი*/
+body{
+   font-family: Arial, Helvetica, sans-serif;
+   background: #f1f1f1;
+   display: flex;
+   justify-content: center;
+   padding-top: 50px;
+   margin-left: 20px;
+   margin-right: 20px;
+}
+
+/* მთავარი კონტენტი*/
+.container{
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    width: 350px;
+    
+}
+
+/* სათაური*/
+h1{
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+/* input და ღილაკი გვერდიგვერდ */
+.input-section{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+input{
+    flex:1;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+
+}
+
+/* ღილაკები */
+button {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background: #4CAF50;
+  color: white;
+}
+
+button.clear {
+  background: #e53935;
+  width: 100%;
+  margin-top: 15px;
+}
+
+/* დავალებების სია */
+
+ul{
+    list-style-type: none;
+    padding:0;
+
+}
+li{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: #f9f9f9;
+    padding: 8px 12px;
+    border-radius: 6px;
+    margin-bottom: 8px;
+
+}
+
+/* დასრულებული დავალებები */
+li.completed{
+    text-decoration: line-through;
+    color:rgb(2, 195, 40)
+}
+
+
+
+/* წაშლის ღილაკი */
+.delete-btn{
+    background: #f82222;
+    padding: 5px 8px;
+    border-radius: 4px;
+}
